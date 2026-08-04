@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b2036">
+<title>Forneria Campana · Atendimento</title>
+<meta name="description" content="Atendimento digital da Forneria Campana — tradição de família, sabores italianos e inspiração na Roma Antiga.">
+<link rel="icon" href="assets/brasao-campana.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="roman-frieze" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="Forneria Campana — início">
+    <span class="crest-mini"><img src="assets/brasao-campana.jpg" alt=""></span>
+    <span class="brand-copy">
+      <span class="brand-name">Forneria Campana</span>
+      <span class="brand-tagline">Tradizione di famiglia</span>
+    </span>
+  </a>
+  <button id="themeToggle" class="icon-btn" type="button" aria-label="Alternar tema claro ou escuro" title="Alternar tema">
+    <span aria-hidden="true">☾</span>
+  </button>
+</header>
+
+<main id="inicio" class="wrap">
+  <section class="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-crest">
+      <span class="crest-halo" aria-hidden="true"></span>
+      <img src="assets/brasao-campana.jpg" alt="Brasão da família Campana">
+    </div>
+    <p class="eyebrow"><span aria-hidden="true">✦</span> Roma · Italia · Tradizione <span aria-hidden="true">✦</span></p>
+    <h1 id="welcome-title">Uma história de família<br><em>servida à mesa.</em></h1>
+    <p class="welcome-text">Receitas de inspiração italiana, hospitalidade calorosa e o cuidado de quem acredita que toda boa conversa começa ao redor do forno.</p>
+    <div class="signature" aria-label="Valores da Forneria Campana">
+      <span>Famiglia</span><i aria-hidden="true"></i><span>Fuoco</span><i aria-hidden="true"></i><span>Sapori</span>
+    </div>
+  </section>
+
+  <section class="chat-card" aria-label="Atendimento da Forneria Campana">
+    <div class="chat-header">
+      <div class="chat-id">
+        <div class="avatar" aria-hidden="true"><img src="assets/brasao-campana.jpg" alt=""></div>
+        <div>
+          <p class="chat-overline">Concierge digital</p>
+          <h2>Atendimento Campana</h2>
+          <p class="subtitle"><span class="dot" aria-hidden="true"></span>online agora</p>
+        </div>
+      </div>
+      <button id="settingsToggle" class="icon-btn settings-btn" type="button" aria-expanded="false" aria-controls="settingsPanel" aria-label="Abrir configurações do atendimento" title="Configurações">
+        <span aria-hidden="true">⚙</span>
+      </button>
+    </div>
+
+    <div id="settingsPanel" class="settings" hidden>
+      <label for="webhookUrl">Endereço do atendimento digital</label>
+      <div class="row">
+        <input type="text" id="webhookUrl" placeholder="https://seu-endereco/webhook/chat" autocomplete="off" spellcheck="false">
+        <button class="btn btn-small" id="saveUrl" type="button">Salvar</button>
+      </div>
+      <p class="hint">Esta configuração fica salva somente neste navegador.</p>
+    </div>
+
+    <div class="chips" id="chips" role="group" aria-label="Sugestões de pergunta">
+      <button class="chip" type="button">Conhecer o cardápio</button>
+      <button class="chip" type="button">Horários</button>
+      <button class="chip" type="button">Opções vegetarianas</button>
+      <button class="chip" type="button">Área de entrega</button>
+    </div>
+
+    <div id="chat" class="chat" role="log" aria-live="polite" aria-label="Histórico da conversa"></div>
+
+    <form id="composer" class="composer">
+      <label for="msgInput" class="sr-only">Mensagem para a Forneria Campana</label>
+      <input type="text" id="msgInput" placeholder="Como podemos recebê-lo hoje?" autocomplete="off">
+      <button class="btn" id="sendBtn" type="submit">
+        <span>Enviar</span><span aria-hidden="true">→</span>
+      </button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <span class="footer-mark" aria-hidden="true">◆</span>
+  <p><strong>Forneria Campana</strong><br>Tradição à mesa, desde sempre.</p>
+  <span class="footer-mark" aria-hidden="true">◆</span>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
